@@ -19,7 +19,8 @@ c-->|2. Write output file|out
 ```mermaid
 flowchart LR
 
-in["Input"]
+in["Input: Spak code file
+(.spk)"]
 
 subgraph c["Compiler"]
 direction LR
@@ -33,9 +34,9 @@ p-->|Sorted tree|g
 
 end
 
-out["Output"]
+out["Output: executable file"]
 
-in-->c
-c-->out
+in-->|1. Read input file|c
+c-->|2. Write output file|out
 
 ```

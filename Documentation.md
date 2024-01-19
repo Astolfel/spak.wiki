@@ -29,7 +29,7 @@ p["Parser"]
 g["Generator"]
 
 t-->|Tokens list|p
-p-->|Tokens tree|g
+p-->|Sorted tree|g
 
 end
 
